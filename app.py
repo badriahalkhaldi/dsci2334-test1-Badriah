@@ -2,7 +2,7 @@ import pandas as pd
 import streamlit as st
 import plotly.express as px
 
-st.title("TechMart Sales Dashboard Badriah alkhaldi")          # add your name here
+st.title("TechMart Sales Dashboard Badriah Alkhaldi")          # add your name here
 
 df = pd.read_csv("orders.csv")
 df["revenue"] = df["quantity"] * df["unit_price"]
